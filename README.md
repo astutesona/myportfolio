@@ -35,18 +35,9 @@ HTML5
 CSS3
 
 JavaScript
-## How to Use
+##  Author
+## Sonali Kumari
 
-You can fork this repository and customize it according to your needs.
-Open the index.html file in any browser to view the website.
-
-## Contact
-
-Feel free to connect with me here:
-
-GitHub:(https://github.com/astutesona)
-
-LinkedIn:(https://www.linkedin.com/in/astutesona/)
 
 Email:astutesona@gmail.com
 ## Support
